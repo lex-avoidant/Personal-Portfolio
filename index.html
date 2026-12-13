@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-brand">
+      <img src="micaller.jpg" alt="Profile picture" class="sidebar-avatar">
+      <div>
+        <h1>Kylexy Micaller</h1>
+        <p class="subtitle">BSIT Student</p>
+      </div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false">Menu</button>
+
+    <nav id="navMenu">
+      <a href="#home" class="active">About Me</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section id="home">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <img src="micaller.jpg" alt="Kylexy's profile picture" class="profile-img">
+        <div class="about-details">
+          <ul class="info-list">
+            <li><strong>Full Name:</strong> Kylexy Anja Sherene M. Micaller</li>
+            <li><strong>Email Address:</strong> lexmicaller@gmail.com</li>
+            <li><strong>Address:</strong> Saint Joseph Village 10, Barangay Langgam, San Pedro, Laguna</li>
+            <li><strong>Social Media:</strong>
+              <a href="https://www.facebook.com/share/19NMsL6uXy/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Kylexy Kas Micaller (Facebook)</a>
+            </li>
+          </ul>
+          <p class="about-bio">
+            Hi! I am Kylexy, and most people call me Lex. I am a Bachelor of Science in Information Technology student at the Polytechnic University of the Philippines.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements">
+      <h2>Achievements</h2>
+      <ol class="achievement-list">
+        <li><strong>1st Place</strong> — Basic Mathematics Quiz Bee Q4E (2025)</li>
+        <li><strong>With High Honors</strong> — Elementary &amp; High School</li>
+        <li><strong>Grade 10 Special Awards</strong> — Best in Editing &amp; Best in Cinematography</li>
+      </ol>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-tags">
+        <li>Adaptability</li>
+        <li>Collaboration</li>
+        <li>Problem-Solving</li>
+        <li>HTML &amp; CSS</li>
+        <li>Video Editing &amp; Cinematography</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+<div class="project-card">
+    <div class="project-content">
+        <h3>Flower Shop Shopping Cart System</h3>
+        <p>
+            A shopping cart system developed using C# that allows
+            users to browse flower products, search by category,
+            manage their cart, and complete purchases. It also
+            includes stock validation, payment processing,
+            discount calculations, receipt generation, and
+            order history.
+        </p>
+        <a href="https://github.com/lex-avoidant/Micaller_Kylexy_ShoppingCartActivity"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+            View on GitHub
+        </a>
+    </div>
+</div>
+<div class="project-card">
+    <div class="project-content">
+        <h3>Flexbox Activity</h3>
+        <p>
+            A simple HTML and CSS project created for a
+            Free Elective activity.
+        </p>
+        <a href="https://github.com/lex-avoidant/flexboxactivity"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+            View on GitHub
+        </a>
+    </div>
+</div>
+</div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <div>
+          <label for="fullname">Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+        </div>
+        <div>
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        </div>
+        <div>
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
